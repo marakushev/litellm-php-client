@@ -14,4 +14,4 @@ $response = $client->chat()->create(new ChatRequest([Message::user('Hello')], mo
 echo $response->firstChoice()->message->text() ?? '';
 ```
 
-Version 0.1.0 is not published yet; see the monorepository root README for local Composer path installation. The complete documentation is distributed in `docs/` in release archives. MIT licensed. This is an independent community project.
+See the [repository README](https://github.com/marakushev/litellm-php/blob/v0.1.0/README.md) for local Composer path installation. The complete documentation is distributed in `docs/` in release archives. MIT licensed. This is an independent community project.
