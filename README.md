@@ -15,3 +15,11 @@ echo $response->firstChoice()->message->text() ?? '';
 ```
 
 See the [repository README](https://github.com/marakushev/litellm-php/blob/v0.1.0/README.md) for local Composer path installation. The complete documentation is distributed in `docs/` in release archives. MIT licensed. This is an independent community project.
+
+## Installation
+
+```sh
+composer require litellm-php/client:^0.1
+```
+
+Development and issue tracking take place in the [main repository](https://github.com/marakushev/litellm-php).

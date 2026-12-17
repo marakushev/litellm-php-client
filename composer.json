@@ -13,5 +13,10 @@
         "psr-4": {
             "LiteLlm\\Client\\": "src/"
         }
+    },
+    "homepage": "https://github.com/marakushev/litellm-php",
+    "support": {
+        "issues": "https://github.com/marakushev/litellm-php/issues",
+        "source": "https://github.com/marakushev/litellm-php-client"
     }
 }
