@@ -1,0 +1,17 @@
+{
+    "name": "litellm-php/client",
+    "description": "Typed PHP client for LiteLLM Proxy with streaming support.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "symfony/http-client": "^7.4 || ^8.0",
+        "symfony/http-client-contracts": "^3.5",
+        "psr/log": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LiteLlm\\Client\\": "src/"
+        }
+    }
+}
